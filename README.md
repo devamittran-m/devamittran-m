@@ -39,4 +39,4 @@ Python · SQL · PyTorch · scikit learn · pandas · LangChain · LangGraph · 
 
 ### Let's connect
 💼 Open to roles in AI safety, AI policy, finance and compliance, and to **freelance** projects.
-📫 [devamittranmohan@gmail.com](mailto:devamittranmohan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/devamittran-m/) · [Portfolio](https://devamittran-m.github.io)
+📫 [devamittranmohan@gmail.com](mailto:devamittranmohan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/devamittran-m/) · [Portfolio](https://devamittran-m.github.io) · [Google Scholar](https://scholar.google.com/citations?user=r4_19PUAAAAJ) · [ORCID](https://orcid.org/0009-0003-7658-7805)
